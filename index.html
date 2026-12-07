@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK Negeri 7 Makassar | Portal Sekolah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <script>
+        try {
+            if (localStorage.getItem('school-theme') === 'dark') {
+                document.documentElement.dataset.theme = 'dark';
+            }
+        } catch (error) {}
+    </script>
+    <link rel="stylesheet" href="style/style.css">
+    
+</head>
+<body>
+    <span class="topline-note"><i class="bi bi-geo-alt-fill me-1"></i>Makassar, Sulawesi Selatan</span>
+    <div class="topline">
+        <div class="container d-flex justify-content-between align-items-center">
+            
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg school-nav sticky-top">
+        <div class="container"> 
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+                <img src="img/logo7.png" alt="Logo SMK Negeri 7 Makassar" class="school-logo">
+                <span class="brand-copy"><strong>SMK NEGERI 7</strong><small>MAKASSAR</small></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#schoolNav" aria-controls="schoolNav" aria-expanded="false" aria-label="Buka navigasi">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="schoolNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#artikel">Berita</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ekstrakulikuler">Program</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ppdb">PPDB</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+                    <li class="nav-item ms-lg-3"><a class="btn btn-school" href="#artikel">Jelajahi <i class="bi bi-arrow-up-right ms-1"></i></a></li>
+                    <li class="nav-item ms-lg-2"><button class="theme-toggle" id="themeToggle" type="button" aria-label="Aktifkan tema gelap" aria-pressed="false" title="Aktifkan tema gelap"><i class="bi bi-moon-stars-fill" aria-hidden="true"></i><span id="themeToggleLabel">Tema gelap</span></button></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+    <section class="hero-section" id="home" aria-label="Sorotan sekolah">
+        <div id="schoolCarousel" class="hero-slideshow">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/identitas2.png" class="d-block w-100 hero-image" alt="Identitas SMK Negeri 7 Makassar">
+                    <div class="carousel-caption text-start">
+                        <span class="eyebrow"><span></span> KABAR SEKOLAH</span>
+                        <h1>Ruang tumbuh<br>generasi terampil.</h1>
+                        <p>Mengenal lebih dekat kegiatan, prestasi, dan kehidupan belajar di SMK Negeri 7 Makassar.</p>
+                        <a href="#artikel" class="btn btn-light hero-link">Baca kabar terbaru <i class="bi bi-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/skaven.png" class="d-block w-100 hero-image" alt="Kegiatan warga SMK Negeri 7 Makassar">
+                    <div class="carousel-caption text-start">
+                        <span class="eyebrow"><span></span> BELAJAR DAN BERKARYA</span>
+                        <h2>Berani mencoba.<br>Siap berkarya.</h2>
+                        <p>Tempat siswa mengembangkan kompetensi, kreativitas, dan karakter.</p>
+                        <a href="#ekstrakulikuler" class="btn btn-light hero-link">Lihat program sekolah <i class="bi bi-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/mengibar.png" class="d-block w-100 hero-image" alt="Upacara bendera di SMK Negeri 7 Makassar">
+                    <div class="carousel-caption text-start">
+                        <span class="eyebrow"><span></span> CERITA DARI SEKOLAH</span>
+                        <h2>Semangat belajar,<br>melangkah bersama.</h2>
+                        <p>Ikuti cerita dan momen kebersamaan keluarga besar SMK Negeri 7 Makassar.</p>
+                        <a href="#galeri" class="btn btn-light hero-link">Lihat galeri <i class="bi bi-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="news-ticker" aria-label="Sorotan berita sekolah">
+        <div class="container d-flex align-items-center">
+            <span class="ticker-label"><i class="bi bi-broadcast me-2"></i>INFO SEKOLAH</span>
+            <p class="mb-0">Ikuti kabar kegiatan dan cerita terbaru dari SMK Negeri 7 Makassar</p>
+            <a href="#artikel" aria-label="Lihat berita"><i class="bi bi-arrow-right"></i></a>
+        </div>
+    </div>
+
+
+    <!--Halaman Untuk Menu Home-->
+    <!--Konten Kata Sambutan, foto kepala sekolah-->
+    <section id="profil" class="profile-section">
+        <div class="container py-5 py-lg-6">
+            <div class="row align-items-end g-3 mb-4">
+                <div class="col-lg-8">
+                    <span class="section-kicker">TENTANG KAMI</span>
+                    <h2 class="section-title">Sekolah untuk belajar,<br class="d-none d-md-block"> tumbuh, dan berdampak.</h2>
+                </div>
+                <div class="col-lg-4">
+                    <p class="section-intro mb-1">SMK Negeri 7 Makassar adalah sekolah menengah kejuruan di Sulawesi Selatan. Kami mendorong siswa untuk mengembangkan kompetensi, karakter, dan potensi diri.</p>
+                </div>
+            </div>
+            <div class="row g-4 align-items-stretch">
+                <div class="col-md-5 col-lg-4">
+                    <figure class="principal-photo mb-0">
+                        <img src="img/kepala1.png" alt="Kepala SMK Negeri 7 Makassar" class="img-fluid">
+                        <figcaption><span>PROFIL SEKOLAH</span><strong>SMK Negeri 7 Makassar</strong></figcaption>
+                    </figure>
+                </div>
+                <div class="col-md-7 col-lg-8">
+                    <div class="vision-panel h-100">
+                        <div class="vision-statement">
+                            <span class="section-kicker">VISI</span>
+                            <h3>Unggul dalam mutu, kokoh dalam IMTAQ, dan santun dalam bertindak.</h3>
+                        </div>
+                        <div class="mission-list">
+                            <span class="section-kicker">MISI SEKOLAH</span>
+                            <ol>
+                                <li>Melaksanakan kegiatan belajar mengajar yang efektif, kondusif, dan tuntas.</li>
+                                <li>Meningkatkan sarana belajar untuk menggali potensi peserta didik.</li>
+                                <li>Mendorong prestasi akademik, olahraga, dan kegiatan ekstrakurikuler.</li>
+                                <li>Mewujudkan lingkungan sekolah yang bersih, sehat, dan berwawasan adiwiyata.</li>
+                                <li>Menumbuhkembangkan jiwa kewirausahaan peserta didik.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!--Halaman Untuk Menu Galeri-->
+    <section id="galeri" class="gallery-section">
+        <div class="container py-5 py-lg-6">
+            <div class="section-heading d-flex flex-wrap justify-content-between align-items-end gap-3">
+                <div>
+                    <span class="section-kicker">MOMEN PILIHAN</span>
+                    <h2 class="section-title mb-0">Galeri sekolah</h2>
+                </div>
+                <span class="heading-note">Cerita dalam bingkai dari keluarga besar Skaven.</span>
+            </div>
+            <div class="row g-3 g-lg-4 mt-2">
+                <div class="col-6 col-lg-3"><figure class="gallery-tile"><img src="img/a.jpg" alt="Pelantikan kepengurusan OSIS"><figcaption>Pelantikan kepengurusan OSIS</figcaption></figure></div>
+                <div class="col-6 col-lg-3"><figure class="gallery-tile"><img src="img/b.jpg" alt="Kebersamaan anggota OSIS dan pembina"><figcaption>OSIS dan pembina</figcaption></figure></div>
+                <div class="col-6 col-lg-3"><figure class="gallery-tile"><img src="img/nagi.jpg" alt="Gerakan peduli lingkungan"><figcaption>Gerakan peduli lingkungan</figcaption></figure></div>
+                <div class="col-6 col-lg-3"><figure class="gallery-tile"><img src="img/heaven.jpg" alt="Apel pembukaan kegiatan lomba"><figcaption>Apel pembukaan lomba</figcaption></figure></div>
+                <div class="col-6 col-lg-3"><figure class="gallery-tile"><img src="img/nagi .jpg" alt="Kegiatan vaksinasi di sekolah"><figcaption>Kegiatan vaksinasi</figcaption></figure></div>
+                <div class="col-6 col-lg-3"><figure class="gallery-tile"><img src="img/futsal1.png" alt="Kegiatan olahraga siswa"><figcaption>Semangat berolahraga</figcaption></figure></div>
+                <div class="col-6 col-lg-3"><figure class="gallery-tile"><img src="img/lkbb.png" alt="Latihan keterampilan baris-berbaris"><figcaption>Latihan baris-berbaris</figcaption></figure></div>
+                <div class="col-6 col-lg-3"><figure class="gallery-tile"><img src="img/heaven.jpg" alt="Ilustrasi karakter anime"><figcaption>Tampak depan sekolah</figcaption></figure></div>
+            </div>
+        </div>
+    </section>
+
+    <!--Halaman Untuk Menu Artikel-->
+    <section id="artikel" class="news-section">
+        <div class="container py-5 py-lg-6">
+            <div class="section-heading d-flex flex-wrap justify-content-between align-items-end gap-3">
+                <div>
+                    <span class="section-kicker">DARI LINGKUNGAN SEKOLAH</span>
+                    <h2 class="section-title mb-0">Kabar Skaven</h2>
+                </div>
+                <a class="text-link" href="#contact">Sampaikan kabar <i class="bi bi-arrow-up-right ms-1"></i></a>
+            </div>
+            <div class="row g-4 mt-2">
+                <div class="col-md-6 col-lg-4">
+                    <article class="card news-card h-100">
+                        <img src="img/nagi.jpg" class="card-img-top" alt="Siswa mengikuti gerakan peduli lingkungan">
+                        <div class="card-body">
+                            <span class="news-category">LINGKUNGAN</span>
+                            <h3 class="card-title">Gerakan peduli lingkungan, belajar menjaga bumi dari sekolah</h3>
+                            <p class="card-text">Kegiatan penghijauan mengajak siswa untuk merawat lingkungan dan membangun kebiasaan peduli alam di sekitar.</p>
+                            <span class="news-byline">Kegiatan sekolah <i class="bi bi-arrow-right ms-auto"></i></span>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <article class="card news-card h-100">
+                        <img src="img/a.jpg" class="card-img-top" alt="Pelantikan kepengurusan OSIS">
+                        <div class="card-body">
+                            <span class="news-category">KESISWAAN</span>
+                            <h3 class="card-title">Pelantikan OSIS, ruang belajar kepemimpinan dan kolaborasi</h3>
+                            <p class="card-text">Serah terima kepengurusan menjadi bagian dari perjalanan siswa untuk berorganisasi dan berkontribusi.</p>
+                            <span class="news-byline">Kegiatan siswa <i class="bi bi-arrow-right ms-auto"></i></span>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <article class="card news-card h-100">
+                        <img src="img/heaven.jpg" class="card-img-top" alt="Kegiatan apel dan perlombaan di sekolah">
+                        <div class="card-body">
+                            <span class="news-category">AKTIVITAS</span>
+                            <h3 class="card-title">Semangat kebersamaan dalam kegiatan dan ajang lomba</h3>
+                            <p class="card-text">Berbagai aktivitas sekolah menjadi kesempatan untuk berlatih disiplin, percaya diri, dan saling mendukung.</p>
+                            <span class="news-byline">Kilas kegiatan <i class="bi bi-arrow-right ms-auto"></i></span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Halaman Untuk Menu Ekstrakulikuler-->
+    <section id="ekstrakulikuler">
+        <div class="title">
+            <h1 class="text-center">Ekstrakulikuler Kami</h1>
+            <p class="text-center">Beberapa Ekstrakulikuler Yang Dimiliki SMK N 7 Makassar </p>
+        </div>
+
+        <div class="ekstrakulikuler">
+            <div class="ekstrakulikuler">
+            
+                <div class="boxEkstrakulikuler">
+                    <div class="perBox">
+                        <img src="img/nagi.jpg" alt="RPL">
+                        <h3>OSIS</h3>
+                    </div>
+    
+                    <div class="perBox">
+                        <img src="img/b.jpg" alt="ATU">
+                        <h3>Rohani Islami</h3>
+                    </div>
+    
+                    <div class="perBox">
+                        <img src="img/heaven.jpg" alt="APHP">
+                        <h3>Paskibra</h3>
+                    </div>
+    
+                    <div class="perBox">
+                        <img src="img/nagi.jpg" alt="API">
+                        <h3>Pramuka</h3>
+                    </div>
+                    <div class="perBox">
+                        <img src="img/a.jpg" alt="RPL">
+                        <h3>Palang Merah Remaja</h3>
+                    </div>
+    
+                    <div class="perBox">
+                        <img src="img/b.jpg" alt="ATU">
+                        <h3>English Club</h3>
+                    </div>
+    
+                    <div class="perBox">
+                        <img src="img/heaven.jpg" alt="APHP">
+                        <h3>Deutsch Club</h3>
+                    </div>
+    
+                    <div class="perBox">
+                        <img src="img/a.jpg" alt="API">
+                        <h3>Futsal</h3>
+                    </div>
+
+                    <div class="perBox">
+                        <img src="img/b.jpg" alt="RPL">
+                        <h3>Basket</h3>
+                    </div>
+    
+                    <div class="perBox">
+                        <img src="img/heaven.jpg" alt="ATU">
+                        <h3>Musikalisasi Puisi</h3>
+                    </div>
+    
+                    <div class="perBox">
+                        <img src="img/a.jpg" alt="APHP">
+                        <h3>Silat</h3>
+                    </div>
+    
+                    <div class="perBox">
+                        <img src="img/b.jpg" alt="API">
+                        <h3>Tari</h3>
+                    </div>
+    
+    
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="ppdb" class="ppdb-section">
+        <div class="container py-5 py-lg-6">
+            <div class="row align-items-end g-3 mb-4">
+                <div class="col-lg-7">
+                    <span class="section-kicker">PENERIMAAN PESERTA DIDIK BARU</span>
+                    <h2 class="section-title">Formulir PPDB</h2>
+                </div>
+                <div class="col-lg-5">
+                    <p class="section-intro mb-1">Isi data awal calon peserta didik dan program keahlian yang diminati.</p>
+                </div>
+            </div>
+
+            <form class="ppdb-form" id="ppdbForm">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label class="form-label" for="ppdbNama">Nama lengkap calon peserta didik</label>
+                        <input class="form-control" id="ppdbNama" name="nama_lengkap" type="text" maxlength="150" autocomplete="name" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label" for="ppdbNisn">NISN</label>
+                        <input class="form-control" id="ppdbNisn" name="nisn" type="text" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" aria-describedby="ppdbNisnHint" required>
+                        <small class="form-text" id="ppdbNisnHint">Masukkan 10 digit NISN.</small>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label" for="ppdbTanggalLahir">Tanggal lahir</label>
+                        <input class="form-control" id="ppdbTanggalLahir" name="tanggal_lahir" type="date" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label" for="ppdbAsalSekolah">Asal sekolah</label>
+                        <input class="form-control" id="ppdbAsalSekolah" name="asal_sekolah" type="text" maxlength="150" autocomplete="organization" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label" for="ppdbProgram">Program keahlian yang diminati</label>
+                        <input class="form-control" id="ppdbProgram" name="program_minat" type="text" maxlength="100" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label" for="ppdbWali">Nama orang tua/wali</label>
+                        <input class="form-control" id="ppdbWali" name="nama_wali" type="text" maxlength="150" autocomplete="off" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label" for="ppdbTelepon">Nomor telepon orang tua/wali</label>
+                        <input class="form-control" id="ppdbTelepon" name="telepon_wali" type="tel" maxlength="25" autocomplete="tel" required>
+                    </div>
+                </div>
+                <p class="ppdb-notice" id="ppdbStatus" role="status" aria-live="polite">Versi demo akan menyimpan data sementara di browser perangkat ini.</p>
+                <button class="btn btn-school ppdb-submit" type="submit">Simpan pendaftaran</button>
+            </form>
+        </div>
+    </section>
+
+     <!--Halaman Untuk Menu Contact Us-->
+    <section id="contact">
+
+    <div class="wrapper">
+        <h1 class="text-center">Contact Us</h1>
+        <p class="text-center">Silahkan isi form berikut jika ada saran & Kritik </p>
+    
+
+    <form id="contactForm">
+      <div>
+          <input type="text" name="nama" maxlength="150" autocomplete="name" required placeholder="Masukkan Nama Anda" aria-label="Nama Anda">
+      </div>
+
+      <div>
+        <input type="email" name="email" maxlength="254" autocomplete="email" required placeholder="Masukkan E-mail Anda" aria-label="E-mail Anda">
+     </div>
+
+     <div>
+        <textarea name="pesan" maxlength="5000" required placeholder="Pesan" aria-label="Pesan"></textarea>
+     </div>
+
+     <p class="ppdb-notice" id="contactStatus" role="status" aria-live="polite"></p>
+     <input type="submit" value="Kirim pesan">
+
+    </form>
+
+    </div>
+
+    </section>
+
+
+    <!--Footer-->
+    <footer>
+        <div class="footer-content">
+            <h3>SMK Negeri 7 Makassar</h3>
+            <p>SMK Negeri 7 Makassar ⋅ Where Tomorrow's Leaders Come Together</p>
+            <ul class="socials">
+                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                <li><a href="#"><i class="fab fa-youtube"></i></a></li>
+                <li><a href="#"><i class="fab fa-facebook"></i></a></li>
+                <li><a href="#"><i class="fab fa-instagram"></i></i></a></li>
+
+
+            </ul>
+        </div>
+        <div class="footer-bottom">
+            <p>copyright &copy;2026 SMK Negeri 7 Makassar. designed by <span><b>Ahmad Givari Al Asirie</b></span></p>
+        </div>
+    </footer>
+    
+
+        
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script/app.js"></script>
+</body>
+</html>
